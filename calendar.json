@@ -1,0 +1,135 @@
+{
+  "title": "Heather's Advent Calendar",
+  "dedication": "After a long year, I wanted to make something special, just for you.",
+  "signature": "Forever yours, your lover",
+  "cover_photo": "photos/poster.JPG",
+  "stickers": [],
+  "days": {
+    "01": {
+      "title": "Day 1: A Christmas Miracle",
+      "photo": "photos/day_1.JPG",
+      "stickers": [],
+      "door_stickers": [
+        {"image": "stickers/miffy-sakura.jpg", "x": 78, "y": 74, "width": 18}
+      ]
+    },
+    "02": {
+      "title": "Day 2: Another letter for you",
+      "photo": "",
+      "stickers": ["stickers/smiski.jpeg"],
+      "door_stickers": [
+        {"image": "stickers/smiski.jpeg", "x": 78, "y": 74, "width": 18}
+      ]
+    },
+    "03": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    },
+    "04": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    },
+    "05": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    },
+    "06": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    },
+    "07": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    },
+    "08": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    },
+    "09": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    },
+    "10": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    },
+    "11": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    },
+    "12": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    },
+    "13": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    },
+    "14": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    },
+    "15": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    },
+    "16": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    },
+    "17": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    },
+    "18": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    },
+    "19": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    },
+    "20": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    },
+    "21": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    },
+    "22": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    },
+    "23": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    },
+    "24": {
+      "title": "A letter for you",
+      "photo": "",
+      "stickers": []
+    }
+  }
+}
