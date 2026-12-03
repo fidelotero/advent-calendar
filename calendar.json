@@ -14,20 +14,20 @@
       ]
     },
     "02": {
-      "title": "Day 2: Another letter for you",
-      "photo": "",
+      "title": "Day 2: Ode to your beautiful smile",
+      "photo": "photos/day_2.jpg",
       "stickers": ["stickers/smiski.jpeg"],
       "door_stickers": [
         {"image": "stickers/smiski.jpeg", "x": 78, "y": 74, "width": 18}
       ]
     },
     "03": {
-      "title": "A letter for you",
-      "photo": "",
+      "title": "Day 3: How We'll Be Happy Again",
+      "photo": "photos/day_3.HEIC",
       "stickers": []
     },
     "04": {
-      "title": "A letter for you",
+      "title": "Day 4: ",
       "photo": "",
       "stickers": []
     },
